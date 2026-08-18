@@ -1,0 +1,8 @@
+{
+  "name": "interactive-code-map",
+  "version": "0.2.1",
+  "description": "Evidence-backed interactive code and business-process maps with verified line-level citations",
+  "author": { "name": "YuLaiZ" },
+  "license": "MIT",
+  "keywords": ["skills", "code-map", "visualization", "evidence", "business-process"]
+}

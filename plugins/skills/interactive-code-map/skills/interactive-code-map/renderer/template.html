@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="__ICM_DOCUMENT_LANG__">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>__ICM_DOCUMENT_TITLE__</title>
+  <meta name="description" content="__ICM_META_DESCRIPTION__">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="__ICM_DOCUMENT_TITLE__">
+  <meta property="og:description" content="__ICM_META_DESCRIPTION__">
+  <meta name="twitter:card" content="summary">__ICM_CANONICAL_BLOCK__
+  <style>
+__ICM_STYLES_CSS__
+  </style>
+</head>
+<body>
+  <div id="root">
+    <main id="graph-viewport" aria-label="__ICM_GRAPH_VIEWPORT_LABEL__">
+      <div id="graph-canvas"></div>
+    </main>
+    <div id="app"></div>
+    <section id="fail-page" hidden role="alert" aria-live="assertive">
+      <h1>__ICM_FAILURE_HEADING__</h1>
+      <p>__ICM_FAILURE_SUMMARY__</p>
+      <p>__ICM_FAILURE_RETRY__</p>
+    </section>
+  </div>
+  <script>
+    window.__ICM_MAPSPEC__ = __ICM_MAPSPEC_JSON__;
+    window.__ICM_DEPS_CONFIG__ = __ICM_DEPS_CONFIG_JSON__;
+  </script>
+  <script>
+__ICM_RENDER_JS__
+  </script>
+</body>
+</html>
