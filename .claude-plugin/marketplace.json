@@ -41,6 +41,19 @@
       ]
     },
     {
+      "name": "interactive-code-map",
+      "source": "./plugins/skills/interactive-code-map",
+      "description": "Evidence-backed interactive code and business-process maps with verified line-level citations",
+      "category": "skills",
+      "tags": [
+        "skills",
+        "code-map",
+        "visualization",
+        "evidence",
+        "business-process"
+      ]
+    },
+    {
       "name": "next-devtools",
       "source": "./plugins/mcp/next-devtools",
       "description": "MCP server for Next.js developer tooling",
